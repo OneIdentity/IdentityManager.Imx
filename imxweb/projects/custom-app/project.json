@@ -147,30 +147,30 @@
     "serve": {
       "executor": "@angular-devkit/build-angular:dev-server",
       "options": {
-        "browserTarget": "custom-app:build"
+        "buildTarget": "custom-app:build"
       },
       "configurations": {
         "production": {
-          "browserTarget": "custom-app:build:production"
+          "buildTarget": "custom-app:build:production"
         },
         "development": {
-          "browserTarget": "custom-app:build:development"
+          "buildTarget": "custom-app:build:development"
         },
         "remote-dev": {
-          "browserTarget": "custom-app:build:remote-dev"
+          "buildTarget": "custom-app:build:remote-dev"
         },
         "remote-qs": {
-          "browserTarget": "custom-app:build:remote-qs"
+          "buildTarget": "custom-app:build:remote-qs"
         },
         "es5": {
-          "browserTarget": "custom-app:build:es5"
+          "buildTarget": "custom-app:build:es5"
         }
       }
     },
     "extract-i18n": {
       "executor": "@angular-devkit/build-angular:extract-i18n",
       "options": {
-        "browserTarget": "custom-app:build"
+        "buildTarget": "custom-app:build"
       }
     },
     "test": {
