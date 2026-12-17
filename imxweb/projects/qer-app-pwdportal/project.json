@@ -148,30 +148,30 @@
     "serve": {
       "executor": "@angular-devkit/build-angular:dev-server",
       "options": {
-        "browserTarget": "qer-app-pwdportal:build"
+        "buildTarget": "qer-app-pwdportal:build"
       },
       "configurations": {
         "production": {
-          "browserTarget": "qer-app-pwdportal:build:production"
+          "buildTarget": "qer-app-pwdportal:build:production"
         },
         "development": {
-          "browserTarget": "qer-app-pwdportal:build:development"
+          "buildTarget": "qer-app-pwdportal:build:development"
         },
         "remote-dev": {
-          "browserTarget": "qer-app-pwdportal:build:remote-dev"
+          "buildTarget": "qer-app-pwdportal:build:remote-dev"
         },
         "remote-qs": {
-          "browserTarget": "qer-app-pwdportal:build:remote-qs"
+          "buildTarget": "qer-app-pwdportal:build:remote-qs"
         },
         "es5": {
-          "browserTarget": "qer-app-pwdportal:build:es5"
+          "buildTarget": "qer-app-pwdportal:build:es5"
         }
       }
     },
     "extract-i18n": {
       "executor": "@angular-devkit/build-angular:extract-i18n",
       "options": {
-        "browserTarget": "qer-app-pwdportal:build"
+        "buildTarget": "qer-app-pwdportal:build"
       }
     },
     "test": {
